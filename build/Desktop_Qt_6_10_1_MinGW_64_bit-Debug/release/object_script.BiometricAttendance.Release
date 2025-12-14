@@ -1,0 +1,10 @@
+release/main.o
+release/MainWindow.o
+release/DatabaseManager.o
+release/User.o
+release/Attendance.o
+release/Fingerprint.o
+release/ScannerDevice.o
+release/qrc_resources.o
+release/moc_MainWindow.o
+release/moc_DatabaseManager.o

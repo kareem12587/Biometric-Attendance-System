@@ -1,0 +1,10 @@
+debug/main.o
+debug/MainWindow.o
+debug/DatabaseManager.o
+debug/User.o
+debug/Attendance.o
+debug/Fingerprint.o
+debug/ScannerDevice.o
+debug/qrc_resources.o
+debug/moc_MainWindow.o
+debug/moc_DatabaseManager.o
